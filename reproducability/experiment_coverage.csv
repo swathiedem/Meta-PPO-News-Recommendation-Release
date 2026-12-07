@@ -1,0 +1,9 @@
+experiment,file,status,observed_unique,expected,missing_keys,extra_keys,duplicate_rows,invalid_metric_rows
+qualitative cases,qualitative_cases_shared_replay_v1/MIND/users_250_steps_20/qualitative_gain_and_failure_cases.csv,available,20.0,,,,,
+five-seed ablation,reviewer_ablation_five_seed.csv,complete,40.0,40.0,0.0,0.0,0.0,0.0
+candidate sensitivity,candidate_size_sensitivity_partial.csv,complete,90.0,90.0,0.0,0.0,0.0,0.0
+reward sensitivity,unclicked_penalty_sensitivity_partial.csv,complete,18.0,18.0,0.0,0.0,0.0,0.0
+no test-time adaptation,no_test_time_adaptation.csv,complete,10.0,10.0,0.0,0.0,0.0,0.0
+inference profiling,inference_latency_memory_parameters.csv,complete,6.0,6.0,0.0,0.0,0.0,0.0
+controlled baselines MIND,controlled_baselines_v2/MIND_steps_2000_batch_32_lr_0.0002_partial.csv,manual_key_review,,20.0,,,,
+controlled baselines EB-NeRD,controlled_baselines_v2/EB-NeRD_steps_2000_batch_32_lr_0.0002_partial.csv,manual_key_review,,20.0,,,,
