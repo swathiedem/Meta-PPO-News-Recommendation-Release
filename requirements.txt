@@ -1,0 +1,30 @@
+# Meta-PPO Python dependencies
+# Install using: pip install -r requirements.txt
+
+# Deep learning and semantic representations
+torch
+sentence-transformers
+transformers
+
+# Data processing
+numpy
+pandas
+pyarrow
+fastparquet
+
+# Evaluation and statistical analysis
+scikit-learn
+scipy
+statsmodels
+
+# Visualization
+matplotlib
+
+# Notebook execution and utilities
+nbformat
+ipython
+tqdm
+psutil
+
+#Add Python dependencies for Meta-PPO experiments
+
