@@ -1,0 +1,3 @@
+dataset,users,impressions,history_min,history_median,history_p95,horizon_min,horizon_median,horizon_p95,horizon_max,raw_candidates_median,raw_candidates_p95,mean_positive_labels_per_impression,fraction_single_positive_impressions,gamma,discount_weight_at_median_horizon,action_space_restricted_to_logged_slate,logging_propensities_available,importance_sampling_used,counterfactual_policy_value_claim_supported
+MIND,4064,16362,10,21.0,76.0,1,3.0,11.0,35,26.0,120.0,1.5665566556655666,0.6984476225400318,0.99,0.9801,True,False,False,False
+EB-NeRD,10000,156482,5,76.0,496.0,1,9.0,53.0,179,9.0,30.0,1.0033869710254215,0.9972520801114505,0.99,0.9227446944279201,True,False,False,False
